@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>U.w.U.k</title>
+
+    <!-- CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css"
+    />
+    <link rel="stylesheet" href="/static/css/index.css" />
+
+    <!-- PreConnect -->
+    <link rel="preconnect" href="https://challenges.cloudflare.com" />
+
+    <!-- JS -->
+    <script
+      src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit"
+      defer
+    ></script>
+    <script src="/static/js/index.js"></script>
+  </head>
+  <body>
+    <div class="content">
+      <div class="box">
+        <h1 class="title">U.w.U.k</h1>
+        <p class="subtitle">10分間限定でDiscordボットをspammerにします</p>
+
+        <label for="token"> 対象のDiscordボットのトークン: </label>
+        <input type="text" class="input" id="token" placeholder="MTQzN..." />
+
+        <label for="content"> スパムするメッセージ: </label>
+        <textarea id="content" class="textarea"></textarea>
+
+        <div id="turnstile-container"></div>
+
+        <div class="is-flex">
+          <button class="button is-primary is-fullwidth" id="run" disabled>
+            実行
+          </button>
+          <span style="margin-right: 5px"></span>
+          <button class="button is-warning is-fullwidth" id="check" disabled>
+            情報照会
+          </button>
+          <span style="margin-right: 5px"></span>
+          <button class="button is-danger is-fullwidth" id="stop" disabled>
+            強制停止
+          </button>
+        </div>
+
+        <pre><code id="log"></code></pre>
+      </div>
+    </div>
+  </body>
+</html>

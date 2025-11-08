@@ -1,0 +1,30 @@
+body {
+  width: 100dvw;
+  height: 100dvh;
+
+  box-sizing: border-box;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.box {
+  width: 80dvw;
+  padding: 30px;
+}
+
+.input,
+.textarea {
+  margin-bottom: 7px;
+}
+
+pre {
+  height: 20dvh;
+  margin-top: 30px;
+}
+
+#log {
+  height: 20dvh;
+  overflow-y: scroll;
+}
